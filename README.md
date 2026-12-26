@@ -2,7 +2,7 @@
 
 Экшн-платформер про человека с крюком. Тестовая сборка для 64-битной Windows.
 
-**[Скачать игру](https://github.com/chocolo-art/hookman/releases/latest/download/hookman-windows.zip)** (38 МБ)
+**[Скачать игру](https://github.com/chocolo-art/hookman/raw/main/hookman-windows.zip)** (38 МБ)
 
 1. Распакуй архив и запусти `Hookman.exe`. Устанавливать ничего не нужно.
 2. Если Windows покажет синее окно «Система Windows защитила ваш компьютер», нажми «Подробнее», затем «Выполнить в любом случае». У игры нет платной цифровой подписи.
